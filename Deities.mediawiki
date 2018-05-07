@@ -1,0 +1,91 @@
+{|
+!Deity
+!Deity ID
+!Deity Bitmask
+!Spell Specific
+|-
+|Agnostic
+|140
+|1
+|N/A
+|-
+|Bertoxxulous
+|201
+|2
+|1
+|-
+|Brell Serilis
+|202
+|4
+|2
+|-
+|Cazic Thule
+|203
+|8
+|3
+|-
+|Erollsi Marr
+|204
+|16
+|4
+|-
+|Bristlebane
+|205
+|32
+|5
+|-
+|Innoruuk
+|206
+|64
+|6
+|-
+|Karana
+|207
+|128
+|7
+|-
+|Mithaniel Marr
+|208
+|256
+|8
+|-
+|Prexus
+|209
+|512
+|9
+|-
+|Quellious
+|210
+|1024
+|10
+|-
+|Rallos Zek
+|211
+|2048
+|11
+|-
+|Rodcet Nife
+|212
+|4096
+|12
+|-
+|Solusek Ro
+|213
+|8192
+|13
+|-
+|The Tribunal
+|214
+|16384
+|14
+|-
+|Tunare
+|215
+|32768
+|15
+|-
+|Veeshan
+|216
+|65536
+|16
+|}
