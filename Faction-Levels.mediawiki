@@ -40,6 +40,8 @@
 |Scowls
 |}
 
+Example:
+
 ```perl
 sub EVENT_SAY {
 	#:: Check that faction is Indifferent or better
